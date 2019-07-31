@@ -48,14 +48,14 @@ You can make changes to your `*.adoc`. When you make changes, monitor your termi
 
 # Example of starting Jekyll and making an `*.adoc` change
 ```
-kueng@Kins-MacBook-Pro ~/work/sandboxes/openliberty.io/src/main/content  (blogSpacingAltText)# jekyll s --drafts
-Configuration file: /Users/kueng/work/sandboxes/openliberty.io/src/main/content/_config.yml
-            Source: /Users/kueng/work/sandboxes/openliberty.io/src/main/content
-       Destination: /Users/kueng/work/sandboxes/openliberty.io/src/main/content/_site
+~/work/sandboxes/openliberty.io/src/main/content  (blogSpacingAltText)# jekyll s --drafts
+Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
+            Source: ~/work/sandboxes/openliberty.io/src/main/content
+       Destination: ~/work/sandboxes/openliberty.io/src/main/content/_site
  Incremental build: disabled. Enable with --incremental
       Generating...
                     done in 23.506 seconds.
- Auto-regeneration: enabled for '/Users/kueng/work/sandboxes/openliberty.io/src/main/content'
+ Auto-regeneration: enabled for '~/work/sandboxes/openliberty.io/src/main/content'
     Server address: http://127.0.0.1:4000/
   Server running... press ctrl-c to stop.
       Regenerating: 1 file(s) changed at 2018-03-16 12:04:56
