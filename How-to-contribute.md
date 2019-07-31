@@ -1,4 +1,4 @@
-When working on a new issue there is a process that we follow in order to get the changes onto openliberty.io.
+When working on a new issue there is a process that we follow in order to get the changes onto https://openliberty.io/.
 
 1. Make sure you have your environment setup already. If you haven't already, please follow https://github.com/OpenLiberty/openliberty.io/wiki/Setting-up-local-website-development 
 2. Check out the development branch from https://github.com/OpenLiberty/openliberty.io/tree/development 
