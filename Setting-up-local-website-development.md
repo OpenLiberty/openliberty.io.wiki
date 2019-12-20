@@ -11,11 +11,12 @@ Also can be used to setup a local development environment when making changes to
 
 ## Install ruby libraries used by the website by running `gem` commands to install these libraries
 
-1. `gem install jekyll bundler jekyll-feed jekyll-asciidoc coderay uglifier octopress-minify-html octokit`
-2. `gem install jekyll-assets -v 2.4.0`
-3. `cd gems/ol-asciidoc`
-4. `gem build ol-asciidoc.gemspec`
-5. `gem install ol-asciidoc-0.0.1.gem`
+1. `gem install jekyll -v 3.8.6`
+2. `gem install bundler jekyll-feed jekyll-asciidoc coderay uglifier octopress-minify-html octokit`
+3. `gem install jekyll-assets -v 2.4.0`
+4. `cd gems/ol-asciidoc`
+5. `gem build ol-asciidoc.gemspec`
+6. `gem install ol-asciidoc-0.0.1.gem`
 
 
 > **Note**: You can find these commands in the build scripts here:
