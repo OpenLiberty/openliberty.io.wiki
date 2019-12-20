@@ -14,9 +14,14 @@ Also can be used to setup a local development environment when making changes to
 1. `gem install jekyll -v 3.8.6`
 2. `gem install bundler jekyll-feed jekyll-asciidoc coderay uglifier octopress-minify-html octokit`
 3. `gem install jekyll-assets -v 2.4.0`
-4. `cd gems/ol-asciidoc`
+4. `pushd gems/ol-asciidoc`
 5. `gem build ol-asciidoc.gemspec`
 6. `gem install ol-asciidoc-0.0.1.gem`
+7. `popd`
+8. `pushd gems/ol-target-blank`
+9. `gem build ol-target-blank.gemspec`
+10. `gem install ol-target-blank-0.0.1.gem`
+11. `popd`
 
 
 > **Note**: You can find these commands in the build scripts here:
