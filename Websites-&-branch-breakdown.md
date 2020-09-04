@@ -1,7 +1,7 @@
 This wiki shows how the production site and each staging site are built:
 
 # Sites built using IBM Cloud
-| Website                           | openliberty.io branch | guide branch | draft guides? | docs branch | blogs branch | draft blogs? |
+| Website                           | openliberty.io branch | guide branch | draft guides? | docs playbook | blogs branch | draft blogs? |
 |-----------------------------------|-----------------------|--------------|---------------|-------------|--------------|--------------|
 | openliberty.io                    | master                | master       | No            | prod      | prod       | No           |
 | dev-openlibertyio.mybluemix.net      | development           | master       | No            | staging     | prod       | No          |
@@ -10,7 +10,7 @@ This wiki shows how the production site and each staging site are built:
 These sites are built using the open source Travis continuous integration tool here: https://travis-ci.org/OpenLiberty/openliberty.io/branches
 (Instructions on how to build and deploy changes using the Travis CI toolchain will be added).
 
-| Website                           | openliberty.io branch | guide branch | draft guides? | docs branch | blogs branch | draft blogs? |
+| Website                           | openliberty.io branch | guide branch | draft guides? | docs playbook | blogs branch | draft blogs? |
 |-----------------------------------|-----------------------|--------------|---------------|-------------|--------------|--------------|
 | demo1-openlibertyio.mybluemix.net | demo1                 | master       | No            | prod      | prod       | No           |
 | demo2-openlibertyio.mybluemix.net | demo2                 | master       | No            | prod      | prod       | No           |
