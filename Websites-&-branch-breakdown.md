@@ -16,4 +16,3 @@ These sites are built using the open source Travis continuous integration tool h
 | demo2-openlibertyio.mybluemix.net | demo2                 | master       | No            | prod      | prod       | No           |
 | draft-openlibertyio.mybluemix.net | draft                | dev          | Yes           | draft       | draft       | Yes          |
 | staging-openlibertyio.mybluemix.net/           | staging                | qa           | No            | staging      | staging       | No           |           
-| ~~qa-guides-dev.mybluemix.net~~       | ~~development~~           | ~~dev~~          | ~~Yes~~           | ~~prod~~     | ~~master~~       | ~~Yes~~          |
