@@ -39,7 +39,7 @@ minify_html: false
 ```
 
 Run the Jekyll server locally
-- `jekyll s --drafts --source src/main/content`
+- `jekyll s --host 0.0.0.0 --future --source src/main/content --config src/main/content/_config.yml,src/main/content/_dev_config.yml --drafts`
     > The `--drafts` flag is to include the `*.adoc` files in the `_drafts` folder. 
 - Go to http://localhost:4000/blog/
 
