@@ -22,7 +22,7 @@ Also can be used to setup a local development environment when making changes to
 
 > **Note**: You can find these commands in the build scripts here:
 https://github.com/OpenLiberty/openliberty.io/blob/master/scripts/build_gem_dependencies.sh
-https://github.com/OpenLiberty/openliberty.io/blob/master/scripts/build_jekyll_maven.sh#L55
+https://github.com/OpenLiberty/openliberty.io/blob/master/scripts/build_jekyll_maven.sh
 
 ## (Optional) Turn off JavaScript/CSS/HTML minification for performance
 
