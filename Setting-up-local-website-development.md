@@ -62,4 +62,7 @@ Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
     Server address: http://127.0.0.1:4000/
   Server running... press ctrl-c to stop.
       Regenerating: 1 file(s) changed at 2018-03-16 12:04:56
-      ```
+```
+
+
+If you need any help setting up your local environment, please open an issue with steps you followed and errors seen in the console  (https://github.com/OpenLiberty/openliberty.io/issues/new).
