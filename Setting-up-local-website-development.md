@@ -13,8 +13,8 @@ Also can be used to setup a local development environment when making changes to
 ## Install ruby libraries used by the website by running `gem` commands to install these libraries
 
 1. `gem install jekyll -v 3.8.6`
-2. `gem install bundler jekyll-feed jekyll-asciidoc jekyll-include-cache coderay uglifier octopress-minify-html octokit`
-3. `gem install jekyll-assets -v 2.4.0`
+2. `gem install jekyll-assets -v 2.4.0`
+3. `gem install bundler jekyll-feed jekyll-asciidoc jekyll-include-cache coderay uglifier octopress-minify-html octokit`
 4. `pushd gems/ol-target-blank`
 5. `gem build ol-target-blank.gemspec`
 6. `gem install ol-target-blank-0.0.1.gem`
