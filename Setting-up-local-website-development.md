@@ -4,6 +4,7 @@ Also can be used to setup a local development environment when making changes to
 ## You will need the following tools installed on your system
 - ruby
 - gem
+- node JS (https://nodejs.org/en/download/)
 
 ## Clone the website code
 1. `git clone git@github.com:OpenLiberty/openliberty.io.git`
