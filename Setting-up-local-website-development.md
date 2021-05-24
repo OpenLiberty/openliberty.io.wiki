@@ -1,4 +1,4 @@
-# Setting up environment for writing DRAFT blog posts
+# Setting up environment
 Also can be used to setup a local development environment when making changes to openliberty.io
 
 ## You will need the following tools installed on your system
@@ -22,8 +22,8 @@ Also can be used to setup a local development environment when making changes to
 
 
 > **Note**: You can find these commands in the build scripts here:
-https://github.com/OpenLiberty/openliberty.io/blob/master/scripts/build_gem_dependencies.sh
-https://github.com/OpenLiberty/openliberty.io/blob/master/scripts/build_jekyll_maven.sh
+https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/ruby_install.sh
+https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/jekyll.sh
 
 ## (Optional) Turn off JavaScript/CSS/HTML minification for performance
 
