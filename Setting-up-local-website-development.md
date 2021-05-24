@@ -65,5 +65,11 @@ Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
       Regenerating: 1 file(s) changed at 2018-03-16 12:04:56
 ```
 
+# To Build docs locally (separate from Jekyll)
+Run
+1) ./scripts/build/node_install.sh
+2) npm i -g serve@6.5.8
+3) ./scripts/build_antora_dev.sh
+
 
 If you need any help setting up your local environment, please open an issue with steps you followed and errors seen in the console  (https://github.com/OpenLiberty/openliberty.io/issues/new).
