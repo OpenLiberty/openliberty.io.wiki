@@ -40,13 +40,13 @@ minify_html: false
 ```
 
 Run the Jekyll server locally
-- `jekyll s --host 0.0.0.0 --future --source src/main/content --config src/main/content/_config.yml,src/main/content/_dev_config.yml --drafts`
-    > The `--drafts` flag is to include the `*.adoc` files in the `_drafts` folder. 
-- Go to http://localhost:4000/blog/
+- ./scripts/jekyll_serve_dev.sh
+- Go to http://localhost:4000/ to see the home page.
 
 # While the Jekyll server is running...
-You can make changes to your `*.adoc`. When you make changes, monitor your terminal for messages saying 
+You can make changes to index.html. When you make changes, monitor your terminal for messages saying 
 `Regenerating: 1 file(s) changed at 2018-03-16 12:04:56 ...done in 13.638151 seconds.`
+Once it's done updating, view your changes on http://localhost:4000/.
 
 
 # Example of starting Jekyll and making an `*.adoc` change
