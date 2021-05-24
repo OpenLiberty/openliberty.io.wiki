@@ -11,6 +11,7 @@ Also can be used to setup a local development environment when making changes to
 2. `cd openliberty.io`
 
 ## Install ruby libraries used by the website by running `gem` commands to install these libraries
+> **Note** If you run into issues installing gems, it is recommended to get RVM for Ruby management on your local machine. Run `\curl -sSL https://get.rvm.io | bash -s stable --ruby` to install RVM and then run `rvm install 2.5.7` and `rvm use 2.5.7 --default` to use the version of Ruby that the website uses.
 
 1. `gem install jekyll -v 3.8.6`
 2. `gem install jekyll-assets -v 2.4.0`
