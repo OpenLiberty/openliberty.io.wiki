@@ -68,8 +68,9 @@ Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
 # To build Docs locally (separate from Jekyll)
 Run
 1) ./scripts/build/node_install.sh
-2) npm i -g serve@6.5.8
-3) ./scripts/build_antora_dev.sh
+2) npm i -g http-server
+3) npm install -g @antora/site-generator-default@2.3.3
+4) ./scripts/build_antora_dev.sh --update
 
 
 If you need any help setting up your local environment, please open an issue with steps you followed and errors seen in the console  (https://github.com/OpenLiberty/openliberty.io/issues/new).
