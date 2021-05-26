@@ -1,4 +1,1 @@
-# JavaDocs
-# Server Config
-# Server Feature
-# Server Commands
+Please refer to the README at https://github.com/OpenLiberty/docs for information on docs.
