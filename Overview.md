@@ -22,7 +22,3 @@
 * Docker image for blog authors
 * https://github.com/OpenLiberty/blogs#docker-container-for-development
 * https://hub.docker.com/r/kinueng/openliberty.io
-
-### TravisCI
-* https://travis-ci.org/OpenLiberty/openliberty.io
-* https://github.com/OpenLiberty/openliberty.io/blob/master/.travis.yml
