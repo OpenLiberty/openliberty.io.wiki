@@ -65,6 +65,10 @@ Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
       Regenerating: 1 file(s) changed at 2018-03-16 12:04:56
 ```
 
+# To clone guides:
+1. First, ensure ruby is installed on your machine
+2. Run `ruby ./scripts/build/clone_guides.rb`
+
 # To build Docs locally (separate from Jekyll)
 First, install node version v12.18.3 on your system, then run:
 1) npm i -g http-server
