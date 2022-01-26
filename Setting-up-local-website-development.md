@@ -77,7 +77,7 @@ First, install node version v12.18.3 on your system, then run:
 1) npm i -g http-server
 2) npm install -g @antora/site-generator-default@2.3.3
 3) ./scripts/build_antora_dev.sh --update
-4) the scripts run for about 30', at the end you would see something like
+4) the above script run for about 30', at the end you would see something like
 ```
 Starting up http-server, serving src/main/content/docs/build/site
 
