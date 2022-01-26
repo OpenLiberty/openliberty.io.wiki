@@ -102,4 +102,9 @@ Hit CTRL-C to stop the server
 
 5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
 
+# Other:
+1. Antora templates https://docs.antora.org/antora-ui-default/templates
+2. Handlebars https://handlebarsjs.com
+
+#
 If you need any help setting up your local environment, please open an issue with steps you followed and errors seen in the console  (https://github.com/OpenLiberty/openliberty.io/issues/new).
