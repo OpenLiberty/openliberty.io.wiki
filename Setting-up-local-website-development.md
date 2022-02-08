@@ -101,6 +101,7 @@ Hit CTRL-C to stop the server
 ```
 
 5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
+6) To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
 
 # Other:
 1. Antora templates https://docs.antora.org/antora-ui-default/templates
