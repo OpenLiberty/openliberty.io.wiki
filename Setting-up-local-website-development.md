@@ -104,6 +104,58 @@ Hit CTRL-C to stop the server
 5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
 6) To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
 
+# To debug backend java code that run on the server side locally (src/main/content/java/io/openliberty/website)
+
+1) Build the openliberty.war, under the root of your openliberty.io git directory run:
+```
+   mkdir -p target/jekyll-webapp
+   jekyll build --future --source src/main/content --destination target/jekyll-webapp
+   mvn -B package
+```
+2) If you don't already have a wlp driver, download and unzip the latest wlp driver from https://openliberty.io/start from `All GA Features`
+3) cd to wlp/bin, create defaultServer 
+`./server create defaultServer`
+4) Use the following server.xml, update the webApplication location to point to your openliberty.war location:
+```
+   <featureManager>
+        <feature>jaxrs-2.1</feature>
+        <feature>jsonb-1.0</feature>
+        <feature>concurrent-1.0</feature>
+        <feature>cdi-2.0</feature>
+        <feature>mpRestClient-1.3</feature>
+        <feature>mpConfig-1.4</feature>
+        <feature>transportSecurity-1.0</feature>
+        <feature>mpOpenAPI-1.0</feature>
+        <feature>beanValidation-2.0</feature>
+        <feature>webCache-1.0</feature>
+    </featureManager>
+
+    <!-- To access this server from a remote client add a host attribute to the following element, e.g. host="*" -->
+    <httpEndpoint id="defaultHttpEndpoint"
+                  httpPort="9080"``
+                  httpsPort="9443" />
+
+    <!-- Automatically expand WAR files and EAR files -->
+    <applicationManager autoExpand="true"/>
+
+    <!-- Default SSL configuration enables trust for default certificates from the Java runtime --> 
+    <ssl id="defaultSSLConfig" trustDefaultCerts="true" />
+
+    <cdi12 enableImplicitBeanArchives="false"/>
+
+    <webApplication contextRoot="/" id="openlibertyio" location="/Users/aknguyen/Liberty/libertyGit/openliberty.io/target/openliberty.war"/>
+
+    <!-- <webApplication contextRoot="/" id="start" location="/Users/aknguyen/libertyGit/start.openliberty.io/target/openliberty-starter-1.0-SNAPSHOT.war"/> -->
+
+    <logging traceSpecification="io.openliberty.website.starter.*=all"></logging>
+
+    <keyStore id="defaultKeyStore"/>
+```
+
+5) Start defaultServer, run `./server run defaultServer`
+6) Go to https://localhost:9443
+7) https://localhost:9443/api/builds/data
+
 # Other:
 1. Antora templates https://docs.antora.org/antora-ui-default/templates
 2. Handlebars https://handlebarsjs.com
