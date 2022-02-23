@@ -41,7 +41,7 @@ minify_html: false
 ```
 
 Run the Jekyll server locally
-- ./scripts/jekyll_serve_dev.sh
+- `./scripts/jekyll_serve_dev.sh`
 - Go to http://localhost:4000/ to see the home page.
 
 # While the Jekyll server is running...
@@ -101,11 +101,11 @@ Hit CTRL-C to stop the server
 ```
 
 5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
-6) To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
+> **Note** To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
 
 # To debug the back-end java code that run on the server side locally (src/main/content/java/io/openliberty/website)
 
-1) To build the openliberty.war, under the root of your local openliberty.io git directory run:
+1) To build the `openliberty.war`, under the root of your local `openliberty.io` git directory run:
 ```
    mkdir -p target/jekyll-webapp
    jekyll build --future --source src/main/content --destination target/jekyll-webapp
@@ -114,7 +114,7 @@ Hit CTRL-C to stop the server
 2) If you don't already have a wlp driver, download and unzip the latest wlp driver from https://openliberty.io/start from `All GA Features`
 3) cd to wlp/bin, create defaultServer 
 `./server create defaultServer`
-4) Use the following server.xml, update the webApplication location to point to your openliberty.war location:
+4) Use the following `server.xml`, update the `webApplication` location to point to your `openliberty.war` location:
 ```
    <featureManager>
         <feature>jaxrs-2.1</feature>
@@ -152,9 +152,9 @@ Hit CTRL-C to stop the server
 ```
 
 5) Start defaultServer, run `./server run defaultServer`
-6) Go to https://localhost:9443
-7) https://localhost:9443/api/builds/data
-8) You might run into some certificate issue then create `retrieve-cert.sh` file
+6) Go to https://localhost:9443 to see the local openliberty.io site
+7) To view the json data https://localhost:9443/api/builds/data
+> **Note** You might run into some certificate issue then create `retrieve-cert.sh` file
 ```
 #!/bin/sh
 #
@@ -172,6 +172,8 @@ then run
 keytool -import -file dhe.pem -alias dheserver -keystore trust.jks -storepass Liberty
 ```
 copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
+8) To run junit test, under the root of your local `openliberty.io` git directory run
+`mvn integration-test`
 
 # Other:
 1. Antora templates https://docs.antora.org/antora-ui-default/templates
