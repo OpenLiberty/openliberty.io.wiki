@@ -73,8 +73,7 @@ Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
 - Run `git clone git@github.com:OpenLiberty/docs.git`
 
 # To build Docs locally (separate from Jekyll)
-First, install node version v12.18.3 on your system, then run:
-1) `npm i -g http-server`
+1) Install node version v12.18.3 `nvm install 12.18.3` on your system (if you have multiple nodes and already installed node 12.18.3, run `nvm use 12.18.3`)
 2) `./scripts/build_antora_dev.sh --update`
 (note: if you want to run locally as a production env then do  `PROD_SITE=true ./scripts/build_antora_dev.sh --update`)
 3) the above script run for about 30', at the end you would see something like
