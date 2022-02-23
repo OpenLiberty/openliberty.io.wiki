@@ -154,6 +154,9 @@ Hit CTRL-C to stop the server
 5) Start defaultServer, run `./server run defaultServer`
 6) Go to https://localhost:9443 to see the local openliberty.io site
 7) To view the json data https://localhost:9443/api/builds/data
+8) To run junit test, under the root of your local `openliberty.io` git directory run
+`mvn integration-test`
+
 > **Note** You might run into some certificate issue then create `retrieve-cert.sh` file
 ```
 #!/bin/sh
@@ -172,8 +175,6 @@ then run
 keytool -import -file dhe.pem -alias dheserver -keystore trust.jks -storepass Liberty
 ```
 copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
-8) To run junit test, under the root of your local `openliberty.io` git directory run
-`mvn integration-test`
 
 # Other:
 1. Antora templates https://docs.antora.org/antora-ui-default/templates
