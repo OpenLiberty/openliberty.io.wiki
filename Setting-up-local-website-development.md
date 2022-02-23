@@ -104,7 +104,7 @@ Hit CTRL-C to stop the server
 5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
 6) To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
 
-# To debug backend java code that run on the server side locally (src/main/content/java/io/openliberty/website)
+# To debug the backend java code that run on the server side locally (src/main/content/java/io/openliberty/website)
 
 1) Build the openliberty.war, under the root of your openliberty.io git directory run:
 ```
