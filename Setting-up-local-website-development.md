@@ -103,9 +103,9 @@ Hit CTRL-C to stop the server
 5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
 6) To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
 
-# To debug the backend java code that run on the server side locally (src/main/content/java/io/openliberty/website)
+# To debug the back-end java code that run on the server side locally (src/main/content/java/io/openliberty/website)
 
-1) Build the openliberty.war, under the root of your openliberty.io git directory run:
+1) To build the openliberty.war, under the root of your local openliberty.io git directory run:
 ```
    mkdir -p target/jekyll-webapp
    jekyll build --future --source src/main/content --destination target/jekyll-webapp
@@ -154,6 +154,24 @@ Hit CTRL-C to stop the server
 5) Start defaultServer, run `./server run defaultServer`
 6) Go to https://localhost:9443
 7) https://localhost:9443/api/builds/data
+8) You might run into some certificate issue then create `retrieve-cert.sh` file
+```
+#!/bin/sh
+#
+# usage: retrieve-cert.sh remote.host.name [port]
+#
+REMHOST=$1
+REMPORT=${2:-443}
+echo |\
+openssl s_client -connect ${REMHOST}:${REMPORT} 2>&1 |\
+sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p'
+```
+then run
+```
+./retrieve-cert.sh public.dhe.ibm.com > dhe.pem
+keytool -import -file dhe.pem -alias dheserver -keystore trust.jks -storepass Liberty
+```
+copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 
 # Other:
 1. Antora templates https://docs.antora.org/antora-ui-default/templates
