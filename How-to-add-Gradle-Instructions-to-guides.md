@@ -1,5 +1,3 @@
-# Work in progress
-This page is in progress and shouldn't be referenced yet.
 
 # Background: 
 Right now, we only have support for Maven instructions in guides on openliberty.io. As part of issue https://github.com/OpenLiberty/openliberty.io/issues/1481, we are going to add support for building the guides using Gradle in addition to Maven. Guides will be updated one-by-one instead of all at once, so support for both the old format of guides and new format will be given.
