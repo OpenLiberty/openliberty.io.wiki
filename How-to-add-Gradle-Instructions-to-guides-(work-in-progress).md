@@ -34,79 +34,78 @@ As part of the conversion to Gradle support, we need to add both the Maven wrapp
 ## How to add maven/gradle tabs:
 
 # How to make the entire maven/gradle tab a hotspot when you click on the tabs:
-`[source, role="maven_section command hotspot"]`
-`----`
-`Run the integration tests against a cluster running with a host name of `localhost`:`
-`mvnw failsafe:integration-test`
-`----`
+```
+[source, role="maven_section command hotspot"]
+----
+Run the integration tests against a cluster running with a host name of `localhost`:
+mvnw failsafe:integration-test`
+----
 
+[source, role="gradle_section command hotspot file=0"]
+----
+Run the integration tests against a cluster running with a host name of `localhost`:
 
-`[source, role="gradle_section command hotspot file=0"]`
-`----`
-`Run the integration tests against a cluster running with a host name of `localhost`:`
-
-
-`gradlew failsafe:integration-test`
-`----`
+gradlew failsafe:integration-test
+----
+```
 
 
 # How to make a part of a maven/gradle tab a hotspot (normal hover behavior):
-`[role="maven_section command", subs="macros"]`
-`----`
-`Run the integration tests against a cluster running with a host name of `localhost`:`
+```
+[role="maven_section command", subs="macros"]
+----
+Run the integration tests against a cluster running with a host name of `localhost`:
 
 
-`+++`
-`<span class="hotspot">`
-`mvnw failsafe:integration-test`
-`</span>`
-`+++`
-`----`
++++
+<span class="hotspot">
+mvnw failsafe:integration-test
+</span>
++++
+----
+```
 
 
 Notice the subs="macro" attribute is required and the triple '+' surrounding the hotspot.
 
 # Maven/gradle tabs nested within Operating System tabs:
-`[.tab_content.windows_section.mac_section]`
-`--`
-`// Run the integration tests against a cluster running with a host name of `localhost`:`
-`// [role='command']`
-`// ````
-`// mvn failsafe:integration-test`
-`// ````
-`[role="maven_section command", subs="macros"]`
-`----`
-`Run the integration tests against a cluster running with a host name of `localhost`:`
+
+```
+[.tab_content.windows_section.mac_section]
+--
+
+[role="maven_section command", subs="macros"]
+----
+Run the integration tests against a cluster running with a host name of `localhost`:
+
++++
+<span class="hotspot">
+mvnw failsafe:integration-test
+</span>
++++
+----
 
 
-`+++`
-`<span class="hotspot">`
-`mvnw failsafe:integration-test`
-`</span>`
-`+++`
-`----`
+[source, role="gradle_section command hotspot file=0"]
+----
+Run the integration tests against a cluster running with a host name of `localhost`:
 
 
-`[source, role="gradle_section command hotspot file=0"]`
-`----`
-`Run the integration tests against a cluster running with a host name of `localhost`:`
+gradlew failsafe:integration-test
+----
+
+--
 
 
-`gradlew failsafe:integration-test`
-`----`
-
-
-`--`
-
-
-`[.tab_content.linux_section]`
-`--`
-`Run the integration tests with the IP address for Minikube:`
-`[role='command']`
-`````
-`mvn failsafe:integration-test -Dsystem.service.root=$(minikube ip):31000 -Dinventory.service.root=$(minikube ip):32000`
-`````
-`--`
+[.tab_content.linux_section]
+--
+Run the integration tests with the IP address for Minikube:
+[role='command']
+```
+`mvn failsafe:integration-test -Dsystem.service.root=$(minikube ip):31000 -Dinventory.service.root=$(minikube ip):32000
+```
+--
+```
 
 
 Example:
