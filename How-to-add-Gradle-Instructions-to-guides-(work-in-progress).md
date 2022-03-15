@@ -10,14 +10,19 @@ Right now, we only have support for Maven instructions in guides on openliberty.
 
 Add the guide permalink to the gradle prerequisite here: https://github.com/OpenLiberty/guides-common/blob/prod/guide_prereqs.json
 
-Example: 
-`{`
-            `"name": "Gradle",`
-            `"link": "https://gradle.org/install",`
-            `"guides": ["kubernetes-intro"],`
-            `"exclude": ["maven-intro"]`
-`}`
-
+Example:
+```
+{
+    "name": "Gradle",
+    "link": "https://gradle.org/install",
+    "guides": [
+        "kubernetes-intro"
+    ],
+    "exclude": [
+        "maven-intro"
+    ]
+}
+```
 
 The first guide to convert was referenced from this comment: https://github.com/OpenLiberty/openliberty.io/issues/1481#issuecomment-640844509
 
