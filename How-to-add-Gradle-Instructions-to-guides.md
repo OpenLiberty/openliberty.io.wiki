@@ -18,7 +18,8 @@ git push
 # Add gradle to the prereqs: 
 (let me know if there's a better way to specify this)
 
-Add the guide permalink to the gradle prerequisite here: https://github.com/OpenLiberty/guides-common/blob/prod/guide_prereqs.json
+Add the guide permalink to the gradle prerequisite here: https://github.com/OpenLiberty/guides-common/blob/gradle/guide_prereqs.json.
+**For now, make sure to add it to the gradle branch which is what demo1 will clone.**
 
 Example:
 ```
