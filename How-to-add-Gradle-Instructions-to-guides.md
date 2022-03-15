@@ -5,6 +5,15 @@ Right now, we only have support for Maven instructions in guides on openliberty.
 # Where to test changes (temporary):
 Use the https://demo1-openlibertyio.mybluemix.net/ site to test gradle instructions initially and make a branch in the guide's repo named `gradle`. The demo1 site will clone the gradle branch.
 
+To rebuild the demo1 pipeline:
+```
+git clone https://github.com/OpenLiberty/openliberty.io
+cd openliberty.io
+git checkout demo1
+git commit -m --allow-empty "Trigger Build"
+git push
+```
+
 
 # Add gradle to the prereqs: 
 (let me know if there's a better way to specify this)
