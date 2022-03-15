@@ -2,6 +2,9 @@
 # Background: 
 Right now, we only have support for Maven instructions in guides on openliberty.io. As part of issue https://github.com/OpenLiberty/openliberty.io/issues/1481, we are going to add support for building the guides using Gradle in addition to Maven. Guides will be updated one-by-one instead of all at once, so support for both the old format of guides and new format will be given.
 
+# Where to test changes (temporary):
+Use the https://demo1-openlibertyio.mybluemix.net/ site to test gradle instructions initially and make a branch in the guide's repo named `gradle`. The demo1 site will clone the gradle branch.
+
 
 # Add gradle to the prereqs: 
 (let me know if there's a better way to specify this)
