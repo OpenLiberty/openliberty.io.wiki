@@ -27,7 +27,7 @@ Example:
     "name": "Gradle",
     "link": "https://gradle.org/install",
     "guides": [
-        "kubernetes-intro"
+        ["gradle-intro", "kubernetes-intro"]
     ],
     "exclude": [
         "maven-intro"
