@@ -4,7 +4,7 @@ Right now, we only have support for Maven instructions in guides on openliberty.
 
 # Where to test changes (temporary):
 
-Reach out to @OpenLiberty/openliberty-io-members when you to try this wiki. The team will need to provision a demo site containing the Gradle support work in openliberty.io.
+Reach out to [@OpenLiberty/openliberty-io-members](https://github.com/orgs/OpenLiberty/teams/openliberty-io-members) when you to try this wiki. The team will need to provision a demo site containing the Gradle support work in openliberty.io.
 
 ~~Use the https://demo1-openlibertyio.mybluemix.net/ site to test gradle instructions initially and make a branch in the guide's repo named `gradle`. The demo1 site will clone the gradle branch.~~
 
