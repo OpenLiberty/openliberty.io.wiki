@@ -1,7 +1,7 @@
 This wiki shows how the production site and each staging site are built:
 
 # Sites built using IBM Cloud (domain to repo/branch mapping)
-|Website/Repo                                                                                        |openliberty.io|blogs   |docs-playbook/docs-javadoc|docs/docs-generated|certifications|\*guides\*     |Build Trigger for commit into [repo:branch]:|Notes:                                                          |
+|Website/Repo                                                                                        |openliberty.io|blogs   |docs-playbook/docs-javadoc|docs/docs-generated|certifications|\*guides\*     |Automatic Build Trigger for commit into [repo:branch]:|Notes:                                                          |
 |----------------------------------------------------------------------------------------------------|--------------|--------|--------------------------|-------------------|--------------|-------------|--------------------------------------------|----------------------------------------------------------------|
 |[openliberty.io](https://openliberty.io)                                                            |prod          |prod    |prod                      |v*.0.0.*           |prod          |prod (master)|openliberty.io:prod blogs:prod                         |openliberty.io                                                  |
 |[staging-openlibertyio](https://staging-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/)                               |staging       |staging |staging                   |v*.0.0.*-staging, staging|staging       |staging (qa) |any `staging` branch of these repos (- guides***)|Collaboration site built from all `staging` branches            |
