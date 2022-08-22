@@ -16,7 +16,8 @@ This wiki shows how the production site and each staging site are built:
 |[certifications-draft-openlibertyio](https://certifications-draft-openlibertyio.mybluemix.net/)     |prod          |-       |-                         |-                  |draft         |-            |certifications:draft                        |Only includes content from: certifications repo + ui            |
 |[guides-staging-openlibertyio](https://guides-staging-openlibertyio.mybluemix.net/)                 |prod          |-       |-                         |-                  |-             |staging (qa) |staging branch of guides-common repo***     |Only includes content from: guides repos + ui                   |
 |[guides-draft-openlibertyio](https://guides-draft-openlibertyio.mybluemix.net/)                     |prod          |-       |-                         |-                  |-             |draft (dev)**|draft branch of guides-common repo***       |Only includes content from: guides (and draft guides) repos + ui|
-|[demo1-openlibertyio](https://demo1-openlibertyio.mybluemix.net/)                     |demo1          |prod       |prod                         |v*.0.0.*                  |prod             |prod (master)       |openliberty.io:demo1| demo site
+|[demo1-openlibertyio](https://demo1-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/)                     |demo1          |prod       |prod                         |v*.0.0.*                  |prod             |prod (master)       |openliberty.io:demo1| demo site
+|[demo2-openlibertyio](https://demo2-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/)                     |demo2          |prod       |prod                         |v*.0.0.*                  |prod             |prod (master)       |openliberty.io:demo2| demo site
 
 ** Includes draft guides  
 *** Suggest using GitHub Action that does an empty commit into guides-common to trigger a build
