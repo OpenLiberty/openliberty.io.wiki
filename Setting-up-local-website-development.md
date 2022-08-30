@@ -176,18 +176,18 @@ keytool -import -file dhe.pem -alias dheserver -keystore trust.jks -storepass Li
 copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 
 #  To build open liberty site to support multiple languages using Jekyll multiple language plugin locally
-     1. Clone the latest website code
+1. Clone the latest website code
 
-     2. Latest code has the `jekyll-multiple-languages-plugin` included in their respective dependency files
+2. Latest code has the `jekyll-multiple-languages-plugin` included in their respective dependency files
         to support multiple languages
 
-     3. In `src/main/content/_config.yml` file it has key called languages.
+3. In `src/main/content/_config.yml` file it has key called languages.
             `languages: ["en"]`
          If the site need to support non-english languages say Japanese, German then add short format of 
          language names in languages array as
               `languages: ["en","jp","de"]`
 
-     4. NLS folder is created to support externalized string in html.
+4. NLS folder is created to support externalized string in html.
         Right now we have file to support English - `src/main/content/_i18n/en.yml`.
         If we need to support multiple languages say Japanese, German respective yml should be created as
           `
@@ -197,9 +197,9 @@ copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
         The file name should be exactly same as the name entered in languages section of 
            `(src/main/content/_config.yml)`
 
-   5. Build site locally using `DRAFT_SITE=true ./scripts/build/build.sh`
+5. Build site locally using `DRAFT_SITE=true ./scripts/build/build.sh`
 
-   6. It generates 
+6. It generates 
        `target/jekyll-webapp (has English folder and files) as root folder`
        `target/jekyll-webapp/jp (Japanese folder and files)`
        `target/jekyll-webapp/de (German folder and files)`
