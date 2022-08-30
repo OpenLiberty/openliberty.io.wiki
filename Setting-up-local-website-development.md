@@ -175,8 +175,11 @@ keytool -import -file dhe.pem -alias dheserver -keystore trust.jks -storepass Li
 ```
 copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 
-# To build open liberty site to support multiple languages using Jekyll multiple language plugin locally
-1.Clone the latest website code
+#  To build open liberty site to support multiple languages using Jekyll multiple language plugin locally
+1. Clone the latest website code
+2. Latest code has the `jekyll-multiple-languages-plugin` included in their respective dependency files
+   to support multiple languages
+
 
 
 # Other:
