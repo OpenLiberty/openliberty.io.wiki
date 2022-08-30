@@ -196,7 +196,10 @@ copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 
 5. Build site locally using `DRAFT_SITE=true ./scripts/build/build.sh`
 
-
+6. It generates 
+       `target/jekyll-webapp (has English folder and files) root folder
+        target/jekyll-webapp/jp (Japanese folder and files)
+        target/jekyll-webapp/de (German folder and files)`
 
 # Other:
 1. Antora templates https://docs.antora.org/antora-ui-default/templates
