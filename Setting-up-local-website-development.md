@@ -179,11 +179,18 @@ copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 1. Clone the latest website code
 2. Latest code has the `jekyll-multiple-languages-plugin` included in their respective dependency files
    to support multiple languages
-3. In `src/main/content/_config.yml` file it has key called `languages`
+3. In `src/main/content/_config.yml` file it has key called languages
       `languages: ["en"]`
    If the site need to support non-english languages say Japanese,German then add short format of 
    language names in languages array as
       `languages: ["en","jp","de"]`
+4. NLS folder is created to support externalized string in html
+      Right now we have file to support English -  `src/main/content/_i18n/en.yml`
+      If we need to support multiple languages say Japanese,German respective yml should be created as
+          `src/main/content/_i18n/jp.yml
+           src/main/content/_i18n/de.yml`
+      The file name should be exactly same as the name entered in languages section of 
+           `(src/main/content/_config.yml)`
 
 
 
