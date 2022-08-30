@@ -187,13 +187,14 @@ copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 4. NLS folder is created to support externalized string in html
       Right now we have file to support English - `src/main/content/_i18n/en.yml`
       If we need to support multiple languages say Japanese, German respective yml should be created as
-          ```
-              src/main/content/_i18n/jp.yml
+          `
+              src/main/content/_i18n/jp.yml,
               src/main/content/_i18n/de.yml
-                                             ```
+                                             `
       The file name should be exactly same as the name entered in languages section of 
            `(src/main/content/_config.yml)`
 
+5. Build site locally using `DRAFT_SITE=true ./scripts/build/build.sh`
 
 
 
