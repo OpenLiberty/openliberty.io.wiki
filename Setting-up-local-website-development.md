@@ -179,9 +179,10 @@ copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 1. Clone the latest website code
 2. Latest code has the `jekyll-multiple-languages-plugin` included in their respective dependency files
    to support multiple languages
-3. In `src/main/content/_config.yml` has key called `languages`
+3. In `src/main/content/_config.yml` file it has key called `languages`
       `languages: ["en"]`
-   If the site need to support non-english languages say Japanese,German then add short format of language names in languages array as
+   If the site need to support non-english languages say Japanese,German then add short format of 
+   language names in languages array as
       `languages: ["en","jp","de"]`
 
 
