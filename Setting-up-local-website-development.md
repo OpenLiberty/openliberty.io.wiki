@@ -181,11 +181,11 @@ copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
    to support multiple languages
 3. In `src/main/content/_config.yml` file it has key called languages
       `languages: ["en"]`
-   If the site need to support non-english languages say Japanese,German then add short format of 
+   If the site need to support non-english languages say Japanese, German then add short format of 
    language names in languages array as
       `languages: ["en","jp","de"]`
-4. NLS folder is created to support externalized string in html
-      Right now we have file to support English - `src/main/content/_i18n/en.yml`
+4. NLS folder is created to support externalized string in html.
+      Right now we have file to support English - `src/main/content/_i18n/en.yml`.
       If we need to support multiple languages say Japanese, German respective yml should be created as
           `
               src/main/content/_i18n/jp.yml,
