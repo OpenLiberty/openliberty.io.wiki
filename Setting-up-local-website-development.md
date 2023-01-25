@@ -2,7 +2,7 @@
 Also can be used to setup a local development environment when making changes to openliberty.io
 
 ## You will need the following tools installed on your system
-- ruby
+- ruby v2.5.7
 - gem
 - node JS (https://nodejs.org/en/download/)
 
