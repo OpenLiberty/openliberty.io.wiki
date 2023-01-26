@@ -2,29 +2,27 @@
 Also can be used to setup a local development environment when making changes to openliberty.io
 
 ## You will need the following tools installed on your system
-- ruby v2.5.7
-- gem
-- node JS (https://nodejs.org/en/download/)
+1. Ruby - We recommend using RVM for Ruby management on your local machine. Run `\curl -sSL https://get.rvm.io | bash -s stable --ruby` to install RVM and then run `rvm install x.x.x` and `rvm use x.x.x --default` where x.x.x is the version currently used by the website. You can determine that version by checking this build script https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/ruby_install.sh.
+2. Gem - should be installed after you install Ruby. You can check your installation by executing `which gem`.
+3. NodeJS - can be installed from https://nodejs.org/en/download/
 
 ## Clone the website code
 1. `git clone git@github.com:OpenLiberty/openliberty.io.git`
 2. `cd openliberty.io`
 
 ## Install ruby libraries used by the website by running `gem` commands to install these libraries
-> **Note** If you run into issues installing gems, it is recommended to get RVM for Ruby management on your local machine. Run `\curl -sSL https://get.rvm.io | bash -s stable --ruby` to install RVM and then run `rvm install 2.5.7` and `rvm use 2.5.7 --default` to use the version of Ruby that the website uses.
+**Note**: Refer to these files for the most up to date list of commands to execute:
+* https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/ruby_install.sh
+* https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/jekyll.sh
 
 1. `gem install jekyll -v 3.8.6`
 2. `gem install jekyll-assets -v 2.4.0`
-3. `gem install bundler jekyll-feed jekyll-asciidoc jekyll-include-cache coderay uglifier octopress-minify-html octokit`
-4. `pushd gems/ol-target-blank`
-5. `gem build ol-target-blank.gemspec`
-6. `gem install ol-target-blank-0.0.1.gem`
-7. `popd`
-
-
-> **Note**: You can find these commands in the build scripts here:
-https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/ruby_install.sh
-https://github.com/OpenLiberty/openliberty.io/blob/prod/scripts/build/jekyll.sh
+3. `gem install jekyll-multiple-languages-plugin`
+4. `gem install bundler jekyll-feed jekyll-asciidoc jekyll-include-cache coderay uglifier octopress-minify-html octokit`
+5. `pushd gems/ol-target-blank`
+6. `gem build ol-target-blank.gemspec`
+7. `gem install ol-target-blank-0.0.1.gem`
+8. `popd`
 
 ## (Optional) Turn off JavaScript/CSS/HTML minification for performance
 
@@ -40,7 +38,7 @@ env: production
 minify_html: false
 ```
 
-Run the Jekyll server locally
+## Run the Jekyll server locally
 - `./scripts/jekyll_serve_dev.sh`
 - Go to http://localhost:4000/ to see the home page.
 
