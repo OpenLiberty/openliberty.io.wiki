@@ -173,6 +173,9 @@ keytool -import -file dhe.pem -alias dheserver -keystore trust.jks -storepass Li
 ```
 copy the trust.jks to /wlp/usr/servers/defaultServer/resources/security
 
+# To Debug the Starter Java Code Locally
+ 
+Follow the instructions [here](https://github.com/OpenLiberty/start.openliberty.io/wiki/Steps-to-Run-and-Debug-the-Starter-Locally)
 #  To build open liberty site to support multiple languages using Jekyll multiple language plugin locally
 1. Clone the latest website code
 
