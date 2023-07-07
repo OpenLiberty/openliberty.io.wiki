@@ -41,7 +41,7 @@ minify_html: false
 ## Run the Jekyll server locally
 - `./scripts/jekyll_serve_dev.sh`
 - Go to http://localhost:4000/ to see the home page.
-
+- If you don't have any blog posts, try running `./scripts/build/clone_blogs.sh` and rerunning the jekyll script
 # While the Jekyll server is running...
 You can make changes to index.html. When you make changes, monitor your terminal for messages saying 
 `Regenerating: 1 file(s) changed at 2018-03-16 12:04:56 ...done in 13.638151 seconds.`
