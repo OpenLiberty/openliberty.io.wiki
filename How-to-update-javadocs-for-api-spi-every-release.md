@@ -1,0 +1,36 @@
+APIs/SPIs
+
+Steps to check in api/spi javadoc changes for every release:
+
+1. Get the generated files from Harry Hoots or we can get it from here
+        the base link for the official release builds: [Liberty GM build](https://wasrtc.hursley.ibm.com:9443/jazz/web/projects/WS-CD#action=com.ibm.team.build.viewDefinition&id=_ERqw4EEDEemKFI0xRbWJ_w) and under that you find the build that is tagged as 'gm' for the release
+
+	`open-liberty-adoc.zip`
+	`com.ibm.openliberty.javadoc.doc.jar`
+
+	unzip these into a temp dir
+
+2. `clone git@github.com:OpenLiberty/docs-javadoc.git`
+
+* create a new branch off `prod`
+* create a new folder name base on version for that release under modules/reference for example next release will be `modules/reference/23.0.0.7`
+* from the unzip `com.ibm.openliberty.javadoc.doc.jar`, copy all the -javadoc folders into `modules/reference/23.0.0.7`
+* `git add -A && git commit -m "api/spi javadoc for 23.0.0.7"`
+* `git push`
+* create PR, review & merge
+
+3. `clone git@github.com:OpenLiberty/docs-generated.git` (this is a Chuck thing to do? - sent Chuck a Slack question)
+
+* create a new branch off vNext or v23.0.0.7?
+* from the unzip `com.ibm.openliberty.javadoc.doc.jar`
+* copy the `feature-nav-api-openliberty.adoc` & `feature-nav-api-openliberty.adoc` files into `modules/reference/partials`
+* copy all `.adoc` files (api and spi under iframe folder `into modules/reference/pages/javadoc`
+* from the unzip open-liberty-adoc.zip
+
+  * copy `nav/feature-nav.adoc` & `nav/config-nav.adoc` files into modules/reference/partials
+  * copy all .adoc files under feature folder into `modules/reference/pages/feature`
+  * copy all .adoc files under config folder into `modules/reference/pages/config`
+
+* `git add -A && git commit -m "api/spi javadoc for 23.0.0.7"`
+* `git push`
+* create PR, review & merge
