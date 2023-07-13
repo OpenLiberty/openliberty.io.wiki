@@ -1,6 +1,4 @@
-APIs/SPIs
-
-Steps to check in api/spi javadoc changes for every release:
+Steps to check in API/SPI javadoc changes for every release:
 
 1. Get the generated files from Harry Hoots or we can get it from here
         the base link for the official release builds: [Liberty GM build](https://wasrtc.hursley.ibm.com:9443/jazz/web/projects/WS-CD#action=com.ibm.team.build.viewDefinition&id=_ERqw4EEDEemKFI0xRbWJ_w) and under that you find the build that is tagged as 'gm' for the release
