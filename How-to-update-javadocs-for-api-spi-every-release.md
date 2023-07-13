@@ -11,18 +11,27 @@ Steps to check in API/SPI javadoc changes for every release:
 2. `clone git@github.com:OpenLiberty/docs-javadoc.git`
 
 * create a new branch off `prod`
+
 * create a new folder name base on version for that release under modules/reference for example next release will be `modules/reference/23.0.0.7`
+
 * from the unzip `com.ibm.openliberty.javadoc.doc.jar`, copy all the -javadoc folders into `modules/reference/23.0.0.7`
+
 * `git add -A && git commit -m "api/spi javadoc for 23.0.0.7"`
+
 * `git push`
+
 * create PR, review & merge
 
+Skip step 3 (Chuck handles step 3 every release)
 3. `clone git@github.com:OpenLiberty/docs-generated.git` (this is a Chuck thing to do? - sent Chuck a Slack question)
 
 * create a new branch off vNext or v23.0.0.7?
+
 * from the unzip `com.ibm.openliberty.javadoc.doc.jar`
-* copy the `feature-nav-api-openliberty.adoc` & `feature-nav-api-openliberty.adoc` files into `modules/reference/partials`
-* copy all `.adoc` files (api and spi under iframe folder `into modules/reference/pages/javadoc`
+
+  * copy the `feature-nav-api-openliberty.adoc` & `feature-nav-api-openliberty.adoc` files into `modules/reference/partials`
+  * copy all `.adoc` files (api and spi under iframe folder `into modules/reference/pages/javadoc`
+
 * from the unzip open-liberty-adoc.zip
 
   * copy `nav/feature-nav.adoc` & `nav/config-nav.adoc` files into modules/reference/partials
@@ -30,5 +39,7 @@ Steps to check in API/SPI javadoc changes for every release:
   * copy all .adoc files under config folder into `modules/reference/pages/config`
 
 * `git add -A && git commit -m "api/spi javadoc for 23.0.0.7"`
+
 * `git push`
+
 * create PR, review & merge
