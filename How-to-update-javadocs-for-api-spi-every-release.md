@@ -44,3 +44,9 @@ Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
 * `git push`
 
 * create PR, review & merge
+
+4. update nav.doc for staging or v23.0.0.7? follow this https://github.com/OpenLiberty/docs#Editing-the-docs-navigation to add 
+
+`include::reference:partial$feature-nav-api-openliberty.adoc[]`
+
+`include::reference:partial$feature-nav-spi-openliberty.adoc[]`
