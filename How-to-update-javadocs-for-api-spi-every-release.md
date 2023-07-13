@@ -23,7 +23,8 @@ Steps to check in API/SPI javadoc changes for every release:
 * create PR, review & merge
 
 Skip step 3 (Chuck handles step 3 every release)
-3. `clone git@github.com:OpenLiberty/docs-generated.git` (this is a Chuck thing to do? - sent Chuck a Slack question)
+
+3. `clone git@github.com:OpenLiberty/docs-generated.git` (this is a Chuck thing to do?)
 
 * create a new branch off vNext or v23.0.0.7?
 
