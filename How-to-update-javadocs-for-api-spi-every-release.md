@@ -26,7 +26,7 @@ Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
 
 3. `clone git@github.com:OpenLiberty/docs-generated.git` (this is a Chuck thing to do?)
 
-* create a new branch off v23.0.0.7-staging
+* create a new branch off `v23.0.0.7-staging`
 
 * from the unzip `com.ibm.openliberty.javadoc.doc.jar`
 
