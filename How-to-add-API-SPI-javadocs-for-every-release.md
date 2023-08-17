@@ -20,7 +20,7 @@ Steps to check in API/SPI javadoc changes for every release:
 
 * `git push`
 
-* create PR, review & merge into draft -> staging
+* create PR, review & merge into staging
 
 Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
 
