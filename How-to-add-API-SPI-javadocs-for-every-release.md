@@ -20,7 +20,7 @@ Steps to check in API/SPI javadoc changes for every release:
 
 * `git push`
 
-* create PR, review & merge into staging
+* create PR, review & merge into `staging`
 
 Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
 
@@ -33,7 +33,7 @@ Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
   * copy the `feature-nav-api-openliberty.adoc` & `feature-nav-api-openliberty.adoc` files into `modules/reference/partials`
   * copy all `.adoc` files (api and spi under iframe folder `into modules/reference/pages/javadoc`
 
-* from the unzip open-liberty-adoc.zip
+* from the unzip `open-liberty-adoc.zip`
 
   * copy `nav/feature-nav.adoc` & `nav/config-nav.adoc` files into modules/reference/partials
   * copy all .adoc files under feature folder into `modules/reference/pages/feature`
