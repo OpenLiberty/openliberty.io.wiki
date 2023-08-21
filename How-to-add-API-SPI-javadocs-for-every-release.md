@@ -31,7 +31,7 @@ Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
 * from the unzip `com.ibm.openliberty.javadoc.doc.jar`
 
   * copy the `feature-nav-api-openliberty.adoc` & `feature-nav-api-openliberty.adoc` files into `modules/reference/partials`
-  * copy all `.adoc` files (api and spi under `iframe` folder into `modules/reference/pages/javadoc`
+  * copy all `.adoc` files (`api` and `spi` under `iframe` folder into `modules/reference/pages/javadoc`
 
 * from the unzip `open-liberty-adoc.zip`
 
