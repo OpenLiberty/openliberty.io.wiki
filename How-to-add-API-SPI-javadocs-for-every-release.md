@@ -35,9 +35,9 @@ Skip step 3 (Chuck handles step 3 every release - has confirmed with Chuck)
 
 * from the unzip `open-liberty-adoc.zip`
 
-  * copy `nav/feature-nav.adoc` & `nav/config-nav.adoc` files into modules/reference/partials
-  * copy all .adoc files under feature folder into `modules/reference/pages/feature`
-  * copy all .adoc files under config folder into `modules/reference/pages/config`
+  * copy `nav/feature-nav.adoc` & `nav/config-nav.adoc` files into `modules/reference/partials`
+  * copy all .adoc files under `feature` folder into `modules/reference/pages/feature`
+  * copy all .adoc files under `config` folder into `modules/reference/pages/config`
 
 * `git add -A && git commit -m "api/spi javadoc for 23.0.0.7"`
 
