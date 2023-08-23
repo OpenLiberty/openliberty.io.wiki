@@ -1,6 +1,6 @@
 These are the steps to follow when delivering changes to Openliberty.io
 1. Set up a local instance of the website for development.  [Instructions can be found here](https://github.com/OpenLiberty/openliberty.io/wiki/Setting-up-local-website-development).
-2. Select an issue to work on from the `Backlog` on our [project board](https://github.com/orgs/OpenLiberty/projects/10/views/9) and complete the following tasks:
+2. Select an issue to work on from the top of the `Backlog` column on our [project board](https://github.com/orgs/OpenLiberty/projects/10/views/9) and then complete the following tasks:
     1. Assign yourself to the issue
     2. Create a branch for the issue
         - **Make sure that the branch source/base is set as `prod`**  
