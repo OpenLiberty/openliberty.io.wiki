@@ -71,7 +71,7 @@ Configuration file: ~/work/sandboxes/openliberty.io/src/main/content/_config.yml
 - Run `git clone git@github.com:OpenLiberty/docs.git`
 
 # To build Docs locally (separate from Jekyll)
-1) Install node version v12.18.3 `nvm install 12.18.3` on your system (if you have multiple nodes and already installed node 12.18.3, run `nvm use 12.18.3`, check current node version `node -v` should return v12.18.3)
+1) Install node version v16 `nvm install 16` on your system (if you have multiple nodes and already installed node 16, run `nvm use 16`, check current node version `node -v` should return v16)
 2) `./scripts/build_antora_dev.sh --update`
 (note: if you want to run locally as a production env then do  `PROD_SITE=true ./scripts/build_antora_dev.sh --update`)
 3) the above script run for about 30', at the end you would see something like
@@ -97,7 +97,7 @@ Available on:
 Hit CTRL-C to stop the server
 ```
 
-5) Go to http://localhost:8080/docs/22.0.0.1 to see docs page.
+5) Go to http://localhost:8080/docs/24.0.0.1 to see docs page.
 > **Note** To clean out caching data, delete build & public folders under src/main/content/antora_ui/ 
 
 # To debug the back-end java code that run on the server side locally (src/main/content/java/io/openliberty/website)
