@@ -10,7 +10,7 @@
 
 3) Comment out the apt-get lines in `scripts/build/build.sh` and `ruby_install.sh` if you don't have apt-get on your lap.
 
-4) Also comment out lines 19-21 in ruby_install.sh
+4) Also comment out lines 19-21 in ruby_install.sh ( Do this if you run into any rvm error when running the build script) 
 
 5) The below is to ensure parse_blog_tags.py doesnt fail, dont have to run all the below commands if you’re running the full site.( _Just until source command if you're running full site_):
 ```
