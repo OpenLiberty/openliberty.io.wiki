@@ -1,18 +1,20 @@
 # Setting Up Website(Complete Build)
 
 (Ensure you have bs4 and lxml installed already)
-1) Uninstall gem using `gem uninstall uglifier`
+1) Ensure that you're using node 16 using `nvm use 16` and ensure python version is 3.11
 
-2) In docs_part_1.sh, comment out lines 15-19:
+2) Uninstall gem using `gem uninstall uglifier`
+
+3) In docs_part_1.sh, comment out lines 15-19:
 `#comment out this below two line in local during build`
 `# ln -s "$(which node)" /usr/bin/node`
 `# ln -s "$(which npm)" /usr/bin/npm`
 
-3) Comment out the apt-get lines in `scripts/build/build.sh` and `ruby_install.sh` if you don't have apt-get on your lap.
+4) Comment out the apt-get lines in `scripts/build/build.sh` and `ruby_install.sh` if you don't have apt-get on your lap.
 
-4) Also comment out lines 19-21 in ruby_install.sh ( Do this if you run into any rvm error when running the build script) 
+5) Also comment out lines 19-21 in ruby_install.sh ( Do this if you run into any rvm error when running the build script) 
 
-5) The below is to ensure parse_blog_tags.py doesnt fail, dont have to run all the below commands if you’re running the full site.( _Just until source command if you're running full site_):
+6) The below is to ensure parse_blog_tags.py doesnt fail, dont have to run all the below commands if you’re running the full site.( _Just until source command if you're running full site_):
 ```
 brew install python@3.11
 brew upgrade python@3.11
@@ -23,13 +25,13 @@ git checkout src/main/content/blog.html
 python3 scripts/build/parse_blog_tags.py
 ./scripts/jekyll_serve_dev.sh
 ```
-6) Run `./scripts/build/build.sh` 
+7) Run `./scripts/build/build.sh` 
 
-7) If you don't already have a wlp driver, download and unzip the latest wlp driver from https://openliberty.io/start from All GA Features
+8) If you don't already have a wlp driver, download and unzip the latest wlp driver from https://openliberty.io/start from All GA Features
 
-8) cd to wlp/bin, create defaultServer `./server create defaultServer`
+9) cd to wlp/bin, create defaultServer `./server create defaultServer`
 
-9) Use the following server.xml, update the webApplication location to point to your openliberty.war location:
+10) Use the following server.xml, update the webApplication location to point to your openliberty.war location:
 ```
 <featureManager>
         <feature>jaxrs-2.1</feature>
@@ -65,13 +67,13 @@ python3 scripts/build/parse_blog_tags.py
 
     <keyStore id="defaultKeyStore"/>
 ```
-10) Start defaultServer, run `./server run defaultServer`
+11) Start defaultServer, run `./server run defaultServer`
 
-11) Go to https://localhost:9443/ to see the local openliberty.io site
+12) Go to https://localhost:9443/ to see the local openliberty.io site
 
-12) To view the json data https://localhost:9443/api/builds/data
+13) To view the json data https://localhost:9443/api/builds/data
 
-13) To run junit test, under the root of your local openliberty.io git directory run `mvn integration-test`
+14) To run junit test, under the root of your local openliberty.io git directory run `mvn integration-test`
 > **Note** You might run into some certificate issue then create `retrieve-cert.sh` file
 ```
 #!/bin/sh
