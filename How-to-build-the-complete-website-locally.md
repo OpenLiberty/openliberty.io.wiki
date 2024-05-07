@@ -1,6 +1,6 @@
 # Setting Up Website(Complete Build)
 
-(Ensure you have bs4 and lxml installed already)
+(Ensure you have bs4 and lxml installed already. If shown "Bs4 not found error", try this command: `pip install beautifulsoup4 --break-system-packages`)
 1) Ensure that you're using node 16 using `nvm use 16` and ensure python version is 3.11
 
 2) Uninstall gem using `gem uninstall uglifier`
