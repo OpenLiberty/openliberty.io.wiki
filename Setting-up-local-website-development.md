@@ -111,7 +111,7 @@ Hit CTRL-C to stop the server
 2) If you don't already have a wlp driver, download and unzip the latest wlp driver from https://openliberty.io/start from `All GA Features`
 3) cd to wlp/bin, create defaultServer 
 `./server create defaultServer`
-4) Use the following `server.xml`, update the `webApplication` location to point to your `openliberty.war` location:
+4) In `wlp/usr/servers/defaultServer/server.xml`, update the `webApplication` location to point to your `openliberty.war` location:
 ```
    <featureManager>
         <feature>jaxrs-2.1</feature>
@@ -128,7 +128,7 @@ Hit CTRL-C to stop the server
 
     <!-- To access this server from a remote client add a host attribute to the following element, e.g. host="*" -->
     <httpEndpoint id="defaultHttpEndpoint"
-                  httpPort="9080"``
+                  httpPort="9080"
                   httpsPort="9443" />
 
     <!-- Automatically expand WAR files and EAR files -->
@@ -139,6 +139,7 @@ Hit CTRL-C to stop the server
 
     <cdi12 enableImplicitBeanArchives="false"/>
 
+    <!-- update the webApplication location to point to your openliberty.war location-->
     <webApplication contextRoot="/" id="openlibertyio" location="/Users/aknguyen/Liberty/libertyGit/openliberty.io/target/openliberty.war"/>
 
     <!-- <webApplication contextRoot="/" id="start" location="/Users/aknguyen/libertyGit/start.openliberty.io/target/openliberty-starter-1.0-SNAPSHOT.war"/> -->
