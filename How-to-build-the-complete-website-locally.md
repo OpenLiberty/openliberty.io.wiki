@@ -31,7 +31,7 @@ python3 scripts/build/parse_blog_tags.py
 
 9) cd to wlp/bin, create defaultServer `./server create defaultServer`
 
-10) Use the following server.xml, update the webApplication location to point to your openliberty.war location:
+10) In `wlp/usr/servers/defaultServer/server.xml`, update the webApplication location to point to your openliberty.war location:
 ```
 <featureManager>
         <feature>jaxrs-2.1</feature>
@@ -48,7 +48,7 @@ python3 scripts/build/parse_blog_tags.py
 
     <!-- To access this server from a remote client add a host attribute to the following element, e.g. host="*" -->
     <httpEndpoint id="defaultHttpEndpoint"
-                  httpPort="9080"``
+                  httpPort="9080"
                   httpsPort="9443" />
 
     <!-- Automatically expand WAR files and EAR files -->
@@ -58,7 +58,8 @@ python3 scripts/build/parse_blog_tags.py
     <ssl id="defaultSSLConfig" trustDefaultCerts="true" />
 
     <cdi12 enableImplicitBeanArchives="false"/>
-
+    
+    <!-- update the webApplication location to point to your openliberty.war location-->
     <webApplication contextRoot="/" id="openlibertyio" location="/Users/aknguyen/Liberty/libertyGit/openliberty.io/target/openliberty.war"/>
 
     <!-- <webApplication contextRoot="/" id="start" location="/Users/aknguyen/libertyGit/start.openliberty.io/target/openliberty-starter-1.0-SNAPSHOT.war"/> -->
