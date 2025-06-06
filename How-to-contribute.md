@@ -2,7 +2,7 @@ When working on a new issue, this is the process that we follow in order to get 
 
 1. Make sure you have your environment setup. If you haven't already, please follow the instructions here: https://github.com/OpenLiberty/openliberty.io/wiki/Setting-up-local-website-development 
 2. Check out the `draft` branch from https://github.com/OpenLiberty/openliberty.io/tree/draft 
-3. Run the command `git checkout -b <branch_name>` to create a branch off of `draft`. The branch name should be a useful name based on what you are fixing/implementing.
+3. Run the command `git checkout -b <branch_name> draft` to create a branch off of `draft`. The branch name should be a useful name based on what you are fixing/implementing.
 4. Make the required changes to address the issue you are working on.
 5. When you have tested the changes locally and are ready to deliver, add the files to your git staging environment using `git add <path_to_file>`.
 6. When all of the files you changed are added, run `git commit -m "<insert_your_commit_message_here>"` using a useful commit message for what you changed.
