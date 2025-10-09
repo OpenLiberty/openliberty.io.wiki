@@ -44,8 +44,8 @@ This guide explains how to set up and run accessibility tests for docs part of w
 4. Select your preferred browser and click Start Testing.
 5. Pick the test file you want to run.
 
-## Viewing Test ResultsTests will execute in the Cypress window.
-
+## Viewing Test Results
+Tests will execute in the Cypress window.
 1. Results are stored locally in the following folder:
 `src/test/cypressjs/results`
 2. You can view:
