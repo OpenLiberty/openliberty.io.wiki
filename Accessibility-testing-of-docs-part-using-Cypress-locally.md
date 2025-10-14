@@ -25,15 +25,13 @@ This guide explains how to set up and run accessibility tests for docs part of w
    * specPattern
    * downloadsFolder
 
-   Example:
+   For example:
 
-   Change:
+   `specPattern: '/__w/openliberty.io/openliberty.io/src/test/cypressjs/cypress/e2e/**/*.cy.js'`
 
-   `specPattern: '/__w/openliberty.io/openliberty.io/src/test/cypressjs/cypress/e2e/*.cy.js'`
+   Change it to match your local path:
 
-   To your local path:
-
-   `specPattern: '/Users/navaneeth/Documents/openliberty.io/src/test/cypressjs/cypress/e2e/*.cy.js'`
+   `specPattern: '/Users/navaneeth/Documents/openliberty.io/src/test/cypressjs/cypress/e2e/**/*.cy.js'`
 
 ## Running Cypress
 1. Launch Cypress using the following command:
